@@ -1,0 +1,16 @@
+media:
+  input: static/uploads
+  output: /uploads
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: src/lib/posts
+    filename: '{primary}.md'
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: description, type: text }
+      - { name: author, type: string }
+      - { name: date, type: date, required: true }
+      - { name: cover, type: image }
+      - { name: body, type: rich-text }
